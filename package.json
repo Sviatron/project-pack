@@ -4,6 +4,7 @@
   "description": "",
   "license": "ISC",
   "author": "",
+  "homepage": "https://sviatron.github.io/project-pack/",
   "type": "commonjs",
   "scripts": {
     "deploy": "gh-pages -d dist",
@@ -12,6 +13,7 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
+    "gh-pages": "^6.3.0",
     "parcel": "^2.16.4"
   }
 }
